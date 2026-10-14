@@ -19,9 +19,9 @@ A high-juice synthwave brick-breaker arcade game with paddle parry boosts, ascen
 - `src/engine/`: clamped-delta game loop (`loop.ts`), keyboard/pointer/touch input (`input.ts`), seeded Mulberry32 PRNG (`random.ts`), and circle/AABB collision & reflection physics (`collision.ts`).
 - `src/effects/`: pooled shatter particles (`particles.ts`), trauma-based screen shake with reduced-motion support (`screen-shake.ts`), rising floating score/combo callouts (`floating-text.ts`), and reactive synthwave star/grid backdrop (`starfield.ts`).
 - `src/audio/`: lazy `AudioContext` facade (`audio-engine.ts`), lookahead-scheduled synthwave music engine that layers up with combo and stage intensity (`music.ts`), and procedural Web Audio sound effects with harmonic combo pitch escalation (`sound-effects.ts`).
-- `src/game/`: shared state and entity types (`types.ts`), 10 hand-crafted stage layouts plus endless procedural loop (`levels.ts`), power-up definitions and capsule mechanics (`power-ups.ts`), and the deterministic `Game` state machine (`game.ts`).
+- `src/game/`: shared state and entity types (`types.ts`), 10 hand-crafted stage layouts plus endless procedural loop (`levels.ts`), power-up definitions and capsule mechanics (`power-ups.ts`), `localStorage`-backed Juice Lab settings (`juice-settings.ts`), and the deterministic `Game` state machine (`game.ts`).
 - `src/render/`: Canvas 2D renderer (`renderer.ts`) with neon bevel bricks, armor crack overlays, comet ball trails, shockwave rings, paddle squash-and-stretch, parry aura, and laser beams.
-- `src/main.ts`, `src/style.css`: responsive arcade cabinet UI, HUD telemetry, overlays, and coarse-pointer touch control deck.
+- `src/main.ts`, `src/style.css`: responsive arcade cabinet UI, HUD telemetry, Juice Lab settings modal, overlays, and coarse-pointer touch control deck.
 
 ## Conventions
 
