@@ -1,0 +1,12 @@
+{
+  "nodeVersion": "24",
+  "outputDirectory": "dist",
+  "basePath": "argument",
+  "scripts": {
+    "build": "build",
+    "test": "test",
+    "coverage": "coverage",
+    "lint": "lint",
+    "formatCheck": "format:check"
+  }
+}
