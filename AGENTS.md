@@ -21,7 +21,7 @@ A high-juice synthwave brick-breaker arcade game with paddle parry boosts, ascen
 - `src/audio/`: lazy `AudioContext` facade (`audio-engine.ts`), lookahead-scheduled synthwave music engine that layers up with combo and stage intensity (`music.ts`), and procedural Web Audio sound effects with harmonic combo pitch escalation (`sound-effects.ts`).
 - `src/game/`: shared state and entity types (`types.ts`), 10 hand-crafted stage layouts plus endless procedural loop (`levels.ts`), power-up definitions and capsule mechanics (`power-ups.ts`), and the deterministic `Game` state machine (`game.ts`).
 - `src/render/`: Canvas 2D renderer (`renderer.ts`) with neon bevel bricks, armor crack overlays, comet ball trails, shockwave rings, paddle squash-and-stretch, parry aura, and laser beams.
-- `src/main.ts`, `src/style.css`: responsive arcade cabinet UI, HUD telemetry, overlays, and coarse-pointer touch control deck.
+- `src/main.ts`, `src/style.css`: responsive arcade cabinet UI, HUD telemetry, Juice Lab settings modal with `localStorage`-backed settings, overlays, and coarse-pointer touch control deck.
 
 ## Conventions
 
